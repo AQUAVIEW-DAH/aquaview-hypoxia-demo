@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07T00:33:27Z",
+  "updated": "2026-12-07T06:28:56Z",
   "update_interval_hours": 6,
   "stations": [
     {
-      "id": "GBHM6",
-      "name": "GBHM6",
+      "id": "BSCA1",
+      "name": "BSCA1",
       "has_model": true,
       "has_realtime": false,
       "status": "historical_only",
@@ -43,16 +43,6 @@
       "n_hyp_days": 77
     },
     {
-      "id": "BSCA1",
-      "name": "BSCA1",
-      "has_model": true,
-      "has_realtime": false,
-      "status": "historical_only",
-      "current": null,
-      "predictions": null,
-      "model_type": "xgboost"
-    },
-    {
       "id": "CRTA1",
       "name": "CRTA1",
       "has_model": true,
@@ -81,6 +71,16 @@
       },
       "n_days": 3362,
       "n_hyp_days": 48
+    },
+    {
+      "id": "GBHM6",
+      "name": "GBHM6",
+      "has_model": true,
+      "has_realtime": false,
+      "status": "historical_only",
+      "current": null,
+      "predictions": null,
+      "model_type": "xgboost"
     },
     {
       "id": "FRKF1",
